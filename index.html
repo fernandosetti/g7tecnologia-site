@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G7 Tecnologia | Consultoria em VMware, Oracle e SQL Server</title>
+<meta name="description" content="Consultoria especializada em virtualização VMware, bancos de dados Oracle e SQL Server e infraestrutura HPE. Desde 2001 sustentando ambientes críticos de empresas de grande porte.">
+<meta name="keywords" content="consultoria VMware, DBA Oracle, DBA SQL Server, vSphere, HPE SimpliVity, migração Oracle 19c, SQL Server Linux, TOTVS Protheus, SAP, infraestrutura HPE, G7 Tecnologia">
+<meta property="og:title" content="G7 Tecnologia | Consultoria em VMware, Oracle e SQL Server">
+<meta property="og:description" content="Virtualização, bancos de dados e infraestrutura crítica. Desde 2001.">
+<link rel="canonical" href="https://g7tecnologia.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://g7tecnologia.com/">
+<link rel="alternate" hreflang="en" href="https://g7tecnologia.com/en.html">
+<link rel="alternate" hreflang="x-default" href="https://g7tecnologia.com/en.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"G7 Tecnologia","legalName":"GSETTI Tecnologia Ltda.","foundingDate":"2001","url":"https://g7tecnologia.com","email":"contato@g7tecnologia.com","areaServed":"Worldwide","founder":{"@type":"Person","name":"Fernando Setti","jobTitle":"Founder & Principal Infrastructure Consultant","sameAs":"https://www.linkedin.com/in/fernandosetti/"},"knowsAbout":["VMware vSphere","Proxmox VE","Oracle Database","Microsoft SQL Server","HPE SimpliVity","SAP databases","TOTVS Protheus"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0a1628; --navy-2:#0f1f38; --navy-3:#16294a;
+  --ink:#0f172a; --text:#334155; --muted:#64748b; --line:#e2e8f0; --bg-soft:#f5f7fa;
+  --accent:#10b981; --accent-2:#0ea5a4; --accent-dark:#047857;
+  --radius:10px; --max:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--text);line-height:1.65;font-size:16px;background:#fff;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.container{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{color:var(--ink);line-height:1.2;font-weight:700;letter-spacing:-0.02em}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:14px}
+.section{padding:104px 0}
+.section-soft{background:var(--bg-soft)}
+.section-dark{background:var(--navy);color:#cbd5e1}
+.section-dark h2,.section-dark h3{color:#fff}
+.section-dark .eyebrow{color:var(--accent)}
+.section-head{max-width:760px;margin-bottom:56px}
+.section-head h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:16px}
+.section-head p{font-size:18px;color:var(--muted)}
+.section-dark .section-head p{color:#94a3b8}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:8px;font-weight:600;font-size:15px;transition:all .2s;cursor:pointer;border:none;font-family:inherit}
+.btn-primary{background:var(--accent);color:#04241a}
+.btn-primary:hover{background:#34d399;transform:translateY(-1px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.28);color:#fff}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark:hover{background:var(--navy-3)}
+.arrow{transition:transform .2s}
+.btn:hover .arrow{transform:translateX(3px)}
+
+/* Header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:all .25s}
+header.scrolled{background:rgba(10,22,40,.96);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo-svg{height:26px;width:auto;color:#fff;display:block}
+.lang{font-size:13px!important;font-weight:600!important;border:1px solid rgba(255,255,255,.25);border-radius:6px;padding:5px 10px}
+.lang:hover{border-color:#fff}
+.logo-mark{font-family:'Nunito',sans-serif;font-weight:900;font-size:30px;letter-spacing:-1px;background:linear-gradient(135deg,#34d399,#0ea5a4);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.logo-text{font-size:13px;line-height:1.25;font-weight:600;color:#e2e8f0;border-left:1px solid rgba(255,255,255,.2);padding-left:12px}
+.logo-text span{display:block;font-weight:400;color:#94a3b8;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.menu{display:flex;gap:32px;align-items:center}
+.menu a{color:#cbd5e1;font-size:14px;font-weight:500;transition:color .2s}
+.menu a:hover{color:#fff}
+.menu .btn{padding:10px 20px;font-size:14px}
+.burger{display:none;background:none;border:none;color:#fff;cursor:pointer;padding:6px}
+
+/* Hero */
+.hero{background:radial-gradient(1200px 600px at 85% 10%,rgba(16,185,129,.16),transparent 60%),radial-gradient(900px 500px at 0% 100%,rgba(14,165,164,.12),transparent 60%),var(--navy);color:#cbd5e1;padding:168px 0 96px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(180deg,#000 0%,transparent 85%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;font-size:clamp(38px,5vw,60px);font-weight:800;letter-spacing:-0.035em;margin-bottom:24px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#34d399,#2dd4bf);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:19px;color:#94a3b8;max-width:600px;margin-bottom:36px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-panel{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:28px}
+.hero-panel h4{color:#fff;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-bottom:20px;color:#94a3b8}
+.pillar{display:flex;gap:16px;padding:16px 0;border-top:1px solid rgba(255,255,255,.08)}
+.pillar:first-of-type{border-top:none;padding-top:0}
+.pillar-icon{flex:none;width:44px;height:44px;border-radius:10px;background:rgba(16,185,129,.12);display:grid;place-items:center;color:#34d399}
+.pillar strong{display:block;color:#fff;font-size:16px;font-weight:600}
+.pillar span{font-size:14px;color:#94a3b8}
+
+/* Stats */
+.stats{background:var(--navy-2);border-top:1px solid rgba(255,255,255,.06)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:40px 28px;border-left:1px solid rgba(255,255,255,.07)}
+.stat:first-child{border-left:none}
+.stat b{display:block;font-size:40px;font-weight:800;color:#fff;letter-spacing:-0.03em;line-height:1.1}
+.stat b small{font-size:22px;color:var(--accent)}
+.stat span{font-size:14px;color:#94a3b8}
+
+/* Expertise */
+.expertise-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.exp-card{border:1px solid var(--line);border-radius:14px;padding:36px 32px;background:#fff;transition:all .25s;display:flex;flex-direction:column}
+.exp-card:hover{border-color:#a7f3d0;box-shadow:0 20px 40px -20px rgba(15,23,42,.18);transform:translateY(-3px)}
+.exp-tag{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:12px}
+.exp-card h3{font-size:24px;margin-bottom:14px}
+.exp-card>p{color:var(--muted);margin-bottom:22px}
+.checks{list-style:none;margin-top:auto}
+.checks li{position:relative;padding:9px 0 9px 28px;border-top:1px solid var(--line);font-size:15px;color:var(--text)}
+.checks li::before{content:"";position:absolute;left:2px;top:15px;width:14px;height:8px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+
+/* Services */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.service{background:#fff;padding:34px 30px}
+.service-num{font-size:13px;font-weight:700;color:var(--accent-dark);margin-bottom:14px;font-variant-numeric:tabular-nums}
+.service h3{font-size:19px;margin-bottom:10px}
+.service p{font-size:15px;color:var(--muted)}
+
+/* Method */
+.method-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:step}
+.step{position:relative;padding-top:28px;border-top:2px solid rgba(255,255,255,.12)}
+.step::before{counter-increment:step;content:"0" counter(step);position:absolute;top:-2px;left:0;padding-top:24px;font-size:13px;font-weight:700;color:var(--accent);border-top:2px solid var(--accent);width:48px}
+.step h3{font-size:20px;margin:22px 0 10px}
+.step p{font-size:15px;color:#94a3b8}
+
+/* Cases */
+.cases-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.case{border:1px solid var(--line);border-radius:14px;padding:34px;background:#fff;display:flex;flex-direction:column}
+.case-meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{font-size:12px;font-weight:600;padding:5px 11px;border-radius:999px;background:#ecfdf5;color:var(--accent-dark)}
+.chip.gray{background:#f1f5f9;color:#475569}
+.case h3{font-size:21px;margin-bottom:12px}
+.case p{color:var(--muted);font-size:15px;margin-bottom:22px}
+.case-result{margin-top:auto;display:flex;gap:28px;padding-top:20px;border-top:1px solid var(--line)}
+.case-result div b{display:block;font-size:24px;font-weight:800;color:var(--ink);letter-spacing:-0.02em}
+.case-result div span{font-size:13px;color:var(--muted)}
+
+/* Sectors */
+.sectors{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sector{display:flex;align-items:center;gap:14px;padding:20px 22px;border:1px solid var(--line);border-radius:12px;background:#fff;font-weight:600;color:var(--ink)}
+.sector small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.sector-dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+
+/* Clients */
+.clients{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.client{flex:0 1 calc(25% - 12px);border:1px solid var(--line);border-radius:12px;text-align:center;padding:0 12px;line-height:1.3;background:#fff;height:110px;display:grid;place-items:center;font-weight:800;font-size:20px;letter-spacing:.06em;color:#94a3b8;text-transform:uppercase;transition:color .2s}
+.client:hover{color:var(--ink)}
+
+/* Tech */
+.tech{display:flex;flex-wrap:wrap;gap:10px}
+.tech span{padding:10px 16px;border:1px solid rgba(255,255,255,.14);border-radius:8px;font-size:14px;color:#e2e8f0;background:rgba(255,255,255,.03)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.about-grid h2{font-size:clamp(30px,3.4vw,40px);margin-bottom:22px}
+.about-grid p{margin-bottom:18px;font-size:17px}
+.values{display:grid;gap:18px}
+.value{padding:24px 26px;border-left:3px solid var(--accent);background:var(--bg-soft);border-radius:0 12px 12px 0}
+.value h4{font-size:17px;margin-bottom:6px}
+.value p{font-size:15px;color:var(--muted);margin:0}
+
+/* CTA band */
+.cta-band{background:linear-gradient(120deg,var(--navy) 0%,var(--navy-3) 100%);border-radius:18px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:32px;color:#cbd5e1}
+.cta-band h2{color:#fff;font-size:clamp(26px,3vw,34px);margin-bottom:8px}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:64px}
+.contact-info h2{font-size:clamp(30px,3.4vw,40px);margin-bottom:18px}
+.contact-info p{font-size:17px;margin-bottom:28px;color:var(--muted)}
+.contact-line{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--line)}
+.contact-line b{display:block;color:var(--ink);font-size:15px}
+.contact-line span,.contact-line a{font-size:15px;color:var(--muted)}
+.contact-line a:hover{color:var(--accent-dark)}
+.ci{flex:none;width:40px;height:40px;border-radius:10px;background:#ecfdf5;color:var(--accent-dark);display:grid;place-items:center}
+form{background:var(--bg-soft);border:1px solid var(--line);border-radius:16px;padding:36px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:6px}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid #cbd5e1;border-radius:8px;font-family:inherit;font-size:15px;background:#fff;color:var(--ink);margin-bottom:16px;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(16,185,129,.15)}
+textarea{min-height:120px;resize:vertical}
+.form-note{font-size:13px;color:var(--muted);margin-top:12px}
+
+/* Footer */
+footer{background:var(--navy);color:#94a3b8;padding:64px 0 32px;font-size:14px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px}
+footer h4{color:#fff;font-size:14px;margin-bottom:16px;letter-spacing:0}
+footer ul{list-style:none}
+footer li{margin-bottom:10px}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+
+/* Partnerships */
+.partner-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:start}
+.partner-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.partner-item{border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:20px;background:rgba(255,255,255,.03)}
+.partner-item strong{display:block;color:#fff;font-size:16px;margin-bottom:4px}
+.partner-item span{font-size:14px;color:#94a3b8}
+.partner-who{list-style:none;margin:28px 0 32px}
+.partner-who li{position:relative;padding:8px 0 8px 26px;color:#cbd5e1;font-size:16px}
+.partner-who li::before{content:"";position:absolute;left:0;top:17px;width:12px;height:2px;background:var(--accent)}
+/* Engagement models */
+.models{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.model{border:1px solid var(--line);border-radius:14px;padding:26px 22px;background:#fff;display:flex;flex-direction:column}
+.model-icon{width:40px;height:40px;border-radius:10px;background:#ecfdf5;color:var(--accent-dark);display:grid;place-items:center;margin-bottom:16px;font-weight:800;font-size:14px}
+.model h3{font-size:17px;margin-bottom:8px}
+.model p{font-size:14px;color:var(--muted)}
+/* Leadership */
+.leader{display:grid;grid-template-columns:260px 1fr;gap:56px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:48px}
+.avatar{position:relative;width:260px;height:300px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,var(--navy),var(--navy-3));display:grid;place-items:center;color:#34d399;font-size:64px;font-weight:800;letter-spacing:-2px}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.leader h3{font-size:30px;margin-bottom:4px}
+.leader-role{color:var(--accent-dark);font-weight:600;margin-bottom:18px}
+.leader p{font-size:16px;margin-bottom:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.tags span{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:#f1f5f9;color:#334155}
+.creds{list-style:none;margin-bottom:24px;font-size:15px}
+.creds li{padding:6px 0;border-top:1px solid var(--line)}
+.creds li b{color:var(--ink)}
+.form-status{margin-top:14px;font-size:14px;font-weight:600}
+.form-status.ok{color:var(--accent-dark)}
+.form-status.err{color:#b91c1c}
+.hp{position:absolute;left:-9999px}
+@media (max-width:1024px){.partner-grid{grid-template-columns:1fr;gap:40px}.models{grid-template-columns:1fr 1fr}.leader{grid-template-columns:1fr;padding:32px}.avatar{width:220px;height:250px}}
+@media (max-width:760px){.partner-list,.models{grid-template-columns:1fr}}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:48px}
+  .expertise-grid,.services-grid,.sectors{grid-template-columns:1fr 1fr}
+  .client{flex-basis:calc(33.33% - 11px)}
+  .method-grid{grid-template-columns:1fr 1fr;row-gap:48px}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:none}
+  .stat{border-top:1px solid rgba(255,255,255,.07)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .section{padding:72px 0}
+  .menu{display:none;position:absolute;top:76px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:flex-start;padding:20px 24px 28px;gap:18px;border-top:1px solid rgba(255,255,255,.08)}
+  .menu.open{display:flex}
+  .burger{display:block}
+  .hero{padding:132px 0 72px}
+  .expertise-grid,.services-grid,.cases-grid,.sectors,.method-grid{grid-template-columns:1fr}
+  .client{flex-basis:calc(50% - 8px);font-size:16px}
+  .row{grid-template-columns:1fr}
+  .cta-band{flex-direction:column;align-items:flex-start;padding:36px}
+  .foot-grid{grid-template-columns:1fr}
+  .logo-text{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="g7grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#0ea5a4"/></linearGradient></defs></svg>
+
+<header id="top">
+  <div class="container nav">
+    <a href="#inicio" class="logo" aria-label="G7 Tecnologia">
+      <svg class="logo-svg" viewBox="70 -700 5532 915" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="G7 Tecnologia"><path fill="url(#g7grad)" d="M156 -475C156 -565 189 -598 299 -598C354 -598 414 -592 478 -581L488 -655C426 -669 360 -676 303 -676C137 -676 70 -614 70 -479V-186C70 -63 122 10 292 10C361 10 438 0 503 -19V-306H420V-80C374 -71 330 -68 295 -68C181 -68 156 -106 156 -191Z M603 -572H914L649 0H734L1000 -575V-646H603Z"/><path fill="currentColor" transform="translate(1240 0)" d="M219 0H305V-589H504V-666H20V-589H219Z M663 -170V-211H953V-313C953 -414 914 -497 770 -497C625 -497 579 -416 579 -315V-169C579 -59 628 10 772 10C833 10 898 -1 944 -18L933 -85C880 -71 827 -62 779 -62C684 -62 663 -93 663 -170ZM663 -321C663 -389 691 -427 770 -427C849 -427 872 -389 872 -321V-281H663Z M1249 10C1292 10 1341 3 1366 -5L1358 -75C1320 -67 1285 -64 1251 -64C1167 -64 1139 -88 1139 -164V-323C1139 -399 1167 -423 1251 -423C1285 -423 1320 -420 1358 -412L1365 -482C1340 -490 1292 -497 1249 -497C1097 -497 1055 -432 1055 -320V-167C1055 -55 1093 10 1249 10Z M1872 0V-373C1872 -448 1844 -497 1766 -497C1708 -497 1624 -471 1570 -445L1562 -487H1494V0H1578V-368C1630 -395 1705 -417 1741 -417C1772 -417 1788 -404 1788 -372V0Z M2398 -173V-314C2398 -416 2342 -497 2200 -497C2058 -497 2002 -416 2002 -314V-173C2002 -71 2058 10 2200 10C2342 10 2398 -71 2398 -173ZM2314 -317V-170C2314 -99 2276 -63 2200 -63C2124 -63 2086 -99 2086 -170V-317C2086 -388 2124 -424 2200 -424C2276 -424 2314 -388 2314 -317Z M2617 0V-698L2533 -686V0Z M3148 -173V-314C3148 -416 3092 -497 2950 -497C2808 -497 2752 -416 2752 -314V-173C2752 -71 2808 10 2950 10C3092 10 3148 -71 3148 -173ZM3064 -317V-170C3064 -99 3026 -63 2950 -63C2874 -63 2836 -99 2836 -170V-317C2836 -388 2874 -424 2950 -424C3026 -424 3064 -388 3064 -317Z M3660 -487H3520C3497 -494 3463 -497 3438 -497C3299 -497 3248 -436 3248 -330V-308C3248 -244 3270 -196 3316 -170C3290 -150 3270 -120 3270 -84C3270 -39 3293 -1 3365 5C3422 10 3440 12 3494 17C3551 22 3566 29 3566 70C3566 121 3554 138 3430 138C3381 138 3318 130 3267 118L3255 184C3310 199 3387 207 3432 207C3608 207 3645 172 3645 66C3645 -8 3611 -42 3523 -51C3462 -57 3436 -60 3385 -65C3363 -67 3353 -74 3353 -93C3353 -114 3371 -131 3388 -145C3403 -143 3420 -142 3438 -142C3565 -142 3629 -203 3629 -308V-330C3628 -368 3620 -402 3602 -427L3660 -438ZM3549 -329V-308C3549 -244 3518 -211 3438 -211C3358 -211 3327 -234 3327 -308V-329C3327 -401 3357 -428 3438 -428C3519 -428 3549 -400 3549 -329Z M3857 0V-487H3773V0ZM3857 -565V-686H3773V-565Z M4362 -339C4362 -443 4316 -497 4177 -497C4125 -497 4063 -488 4017 -476L4026 -409C4064 -417 4125 -425 4172 -425C4251 -425 4278 -404 4278 -343V-267H4148C4050 -267 3999 -231 3999 -130C3999 -44 4037 10 4128 10C4187 10 4243 -6 4286 -36L4291 0H4362ZM4278 -102C4241 -78 4194 -62 4152 -62C4092 -62 4083 -82 4083 -132C4083 -181 4102 -197 4154 -197H4278Z"/></svg>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#especialidades">Especialidades</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#parcerias">Parcerias</a>
+      <a href="#casos">Casos</a>
+      <a href="#clientes">Clientes</a>
+      <a href="#sobre">Sobre</a>
+      <a href="en.html" class="lang" title="English version">EN</a>
+      <a href="#contato" class="btn btn-primary">Fale com um especialista</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Abrir menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Consultoria em infraestrutura crítica · desde 2001</span>
+      <h1>Virtualização e bancos de dados que <em>não podem parar</em>.</h1>
+      <p class="lead">A G7 Tecnologia projeta, migra e sustenta ambientes VMware, Oracle e SQL Server de empresas de grande porte, com engenharia sênior, monitoramento 24x7 e contratos de longo prazo.</p>
+      <div class="hero-ctas">
+        <a href="#contato" class="btn btn-primary">Solicitar um diagnóstico <span class="arrow">→</span></a>
+        <a href="#casos" class="btn btn-ghost">Ver casos de sucesso</a>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <h4>Nossas especialidades</h4>
+      <div class="pillar">
+        <div class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></div>
+        <div><strong>VMware vSphere</strong><span>Clusters, hiperconvergência HPE SimpliVity e modernização</span></div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
+        <div><strong>Oracle Database</strong><span>DBA, Data Guard, RMAN, upgrades e tuning</span></div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-7"/></svg></div>
+        <div><strong>Microsoft SQL Server</strong><span>Performance, alta disponibilidade e SQL Server em Linux</span></div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12a8 8 0 0114-5.3M20 12a8 8 0 01-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div>
+        <div><strong>Proxmox VE e modernização</strong><span>Saída do VMware com migração planejada e menor custo</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat"><b>2001</b><span>Ano de fundação da G7</span></div>
+    <div class="stat"><b>10<small>+ anos</small></b><span>Duração de vários contratos de suporte ativos</span></div>
+    <div class="stat"><b>24x7</b><span>Monitoramento automatizado de servidores e bancos</span></div>
+    <div class="stat"><b>N2/N3</b><span>Suporte de engenharia sênior, sem intermediários</span></div>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section class="section" id="especialidades">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Especialidades</span>
+      <h2>Profundidade técnica onde o risco é maior</h2>
+      <p>Concentramos nossa prática nas camadas que sustentam o ERP (TOTVS Protheus, SAP) e as operações do cliente: a plataforma de virtualização e os bancos de dados.</p>
+    </div>
+    <div class="expertise-grid">
+      <div class="exp-card reveal">
+        <span class="exp-tag">Virtualização</span>
+        <h3>VMware vSphere</h3>
+        <p>Do sizing ao suporte contínuo de clusters que hospedam centenas de máquinas virtuais em produção. Profissional certificado VMware VCP.</p>
+        <ul class="checks">
+          <li>Design e implantação de clusters vSphere e vCenter</li>
+          <li>Hiperconvergência HPE SimpliVity</li>
+          <li>Upgrades respeitando matrizes de compatibilidade</li>
+          <li>Migração físico → virtual e entre storages</li>
+          <li>Integração com storages HPE MSA, 3PAR e SAN</li>
+        </ul>
+      </div>
+      <div class="exp-card reveal">
+        <span class="exp-tag">Modernização</span>
+        <h3>Proxmox VE e modernização</h3>
+        <p>Para empresas que estão reavaliando o custo e a dependência do licenciamento VMware: avaliação, migração planejada e operação de plataformas alternativas.</p>
+        <ul class="checks">
+          <li>Assessment de custo e viabilidade com HPE CloudPhysics</li>
+          <li>Migração VMware → Proxmox VE com janelas planejadas</li>
+          <li>Clusters Proxmox com storage compartilhado (MSA / SAN)</li>
+          <li>Proxmox Backup Server com rotinas e relatórios automáticos</li>
+          <li>HPE VM Essentials como alternativa suportada pela HPE</li>
+        </ul>
+      </div>
+      <div class="exp-card reveal">
+        <span class="exp-tag">Banco de dados</span>
+        <h3>Oracle Database</h3>
+        <p>Administração de bases críticas de ERP, com foco em disponibilidade, recuperação validada por testes de restore e performance previsível.</p>
+        <ul class="checks">
+          <li>Upgrades e migrações (ex.: 10g → 19c)</li>
+          <li>Oracle Data Guard e ambientes de contingência</li>
+          <li>Backup e recovery com RMAN, testes de restore</li>
+          <li>Tuning de SQL, instância e armazenamento</li>
+          <li>Oracle Database Appliance (ODA)</li>
+          <li>Bases de ERP TOTVS Protheus e SAP</li>
+        </ul>
+      </div>
+      <div class="exp-card reveal">
+        <span class="exp-tag">Banco de dados</span>
+        <h3>Microsoft SQL Server</h3>
+        <p>Diagnóstico e solução de problemas de performance em ambientes de alta carga, de versões legadas ao SQL Server 2022.</p>
+        <ul class="checks">
+          <li>Análise de performance, esperas e planos de execução</li>
+          <li>Migração para SQL Server em Linux (SUSE / RHEL)</li>
+          <li>Alta disponibilidade, backup e restore</li>
+          <li>Otimização de licenciamento Standard × Enterprise</li>
+          <li>Bases de ERP TOTVS Protheus e SAP</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section section-soft" id="servicos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Serviços</span>
+      <h2>Do diagnóstico à operação contínua</h2>
+      <p>Atuamos em projetos pontuais e em contratos de sustentação de longo prazo, sempre conduzidos pelo mesmo especialista sênior que conhece o seu ambiente.</p>
+    </div>
+    <div class="services-grid reveal">
+      <div class="service"><div class="service-num">01</div><h3>Assessment e sizing</h3><p>Levantamento do ambiente com ferramentas como HPE CloudPhysics, análise de capacidade e recomendação técnica e financeira.</p></div>
+      <div class="service"><div class="service-num">02</div><h3>Projetos de migração</h3><p>Migrações de plataforma, storage, versão de banco e sistema operacional com janelas planejadas e plano de retorno.</p></div>
+      <div class="service"><div class="service-num">03</div><h3>DBA como serviço</h3><p>Administração recorrente de Oracle, SQL Server, MySQL e DB2: rotinas, backups, atualizações e tuning.</p></div>
+      <div class="service"><div class="service-num">04</div><h3>Sustentação N2/N3</h3><p>Contratos de suporte especializado para virtualização, servidores, SAN e storages, com atendimento direto por um engenheiro sênior.</p></div>
+      <div class="service"><div class="service-num">05</div><h3>Monitoramento 24x7</h3><p>Monitoramento proativo de servidores, bancos e serviços, com alertas antes que o problema chegue ao usuário.</p></div>
+      <div class="service"><div class="service-num">06</div><h3>Continuidade e recuperação</h3><p>Estratégias de backup, replicação e contingência, e atuação em resposta a incidentes, inclusive ransomware.</p></div>
+      <div class="service"><div class="service-num">07</div><h3>Infraestrutura HPE</h3><p>Como parceiro HPE, especificamos e implantamos servidores ProLiant, storages MSA, SimpliVity e redes Aruba.</p></div>
+      <div class="service"><div class="service-num">08</div><h3>Bancos de dados de ERP</h3><p>Sustentação e diagnóstico ponta a ponta das bases de TOTVS Protheus e SAP: banco, virtualização, storage e rede.</p></div>
+      <div class="service"><div class="service-num">09</div><h3>Modernização de plataforma</h3><p>Avaliação de alternativas ao licenciamento VMware atual e migração para HPE VM Essentials ou Proxmox VE.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNERSHIPS -->
+<section class="section section-dark" id="parcerias">
+  <div class="container partner-grid">
+    <div class="reveal">
+      <span class="eyebrow">Parcerias</span>
+      <h2 style="font-size:clamp(30px,3.6vw,42px);margin-bottom:16px">Seus clientes. Nossa engenharia.</h2>
+      <p style="font-size:18px;color:#94a3b8">Apoiamos MSPs, integradores e consultorias de TI que precisam ampliar sua capacidade técnica com engenharia sênior em virtualização e bancos de dados, de forma flexível e confidencial.</p>
+      <ul class="partner-who"><li>Managed Service Providers (MSPs)</li><li>Integradores e revendas de soluções HPE e Oracle</li><li>Consultorias de TI e empresas de outsourcing</li><li>Equipes internas que precisam de reforço especializado</li></ul>
+      <a href="#contato" class="btn btn-primary">Seja um parceiro <span class="arrow">→</span></a>
+      <p style="margin-top:16px;font-size:15px;color:#94a3b8">ou escreva para <a href="mailto:partnerships@g7tecnologia.com" style="color:#34d399;font-weight:600">partnerships@g7tecnologia.com</a></p>
+    </div>
+    <div class="partner-list reveal"><div class="partner-item"><strong>Entrega white label</strong><span>Execução técnica em nome do parceiro, com a marca e o processo dele.</span></div><div class="partner-item"><strong>Subcontratação por projeto</strong><span>Escopo, cronograma e entregáveis definidos.</span></div><div class="partner-item"><strong>Reforço sênior especializado</strong><span>Experiência sênior disponível para demandas específicas.</span></div><div class="partner-item"><strong>Consultoria fracionada</strong><span>Arquiteto ou DBA sênior com dedicação parcial recorrente.</span></div><div class="partner-item"><strong>Suporte remoto N2/N3</strong><span>Escalonamento técnico para o time do parceiro.</span></div><div class="partner-item"><strong>Confidencialidade</strong><span>Atuação sob NDA e respeito à relação comercial do parceiro.</span></div></div>
+  </div>
+</section>
+
+<!-- ENGAGEMENT MODELS -->
+<section class="section" id="modelos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Modelos de contratação</span>
+      <h2>Formatos flexíveis para cada necessidade</h2>
+      <p>Do diagnóstico pontual à sustentação contínua, trabalhamos no formato mais adequado ao seu contexto.</p>
+    </div>
+    <div class="models reveal"><div class="model"><div class="model-icon">01</div><h3>Projeto fechado</h3><p>Escopo, cronograma e entregáveis definidos.</p></div><div class="model"><div class="model-icon">02</div><h3>Engenharia sob demanda</h3><p>Horas para diagnósticos e intervenções especializadas.</p></div><div class="model"><div class="model-icon">03</div><h3>Consultoria fracionada</h3><p>Especialista sênior com dedicação parcial recorrente.</p></div><div class="model"><div class="model-icon">04</div><h3>Parceria white label</h3><p>Execução técnica em nome de parceiros, conforme contrato.</p></div><div class="model"><div class="model-icon">05</div><h3>Serviços gerenciados</h3><p>Administração e sustentação recorrentes de infraestrutura e bancos.</p></div></div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="section section-dark" id="metodologia">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Como trabalhamos</span>
+      <h2>Método previsível para ambientes que não admitem improviso</h2>
+      <p>Cada projeto segue as mesmas etapas, com documentação e validação em cada uma delas.</p>
+    </div>
+    <div class="method-grid">
+      <div class="step reveal"><h3>Diagnóstico</h3><p>Coleta de dados reais de uso, gargalos, riscos e dependências do ambiente atual.</p></div>
+      <div class="step reveal"><h3>Arquitetura</h3><p>Desenho da solução, dimensionamento, cronograma, janelas de parada e plano de rollback.</p></div>
+      <div class="step reveal"><h3>Execução</h3><p>Implantação e migração conduzidas por engenheiro sênior, com testes e homologação junto ao cliente.</p></div>
+      <div class="step reveal"><h3>Sustentação</h3><p>Monitoramento 24x7, manutenção preventiva, atualizações e suporte N2/N3 contínuo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section class="section" id="casos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Casos de sucesso</span>
+      <h2>Resultados em ambientes reais de produção</h2>
+      <p>Alguns projetos recentes. Detalhes de clientes são preservados por confidencialidade.</p>
+    </div>
+    <div class="cases-grid">
+      <article class="case reveal">
+        <div class="case-meta"><span class="chip">Modernização</span><span class="chip gray">Varejo e agronegócio</span></div>
+        <h3>Migração de VMware para Proxmox VE com novos servidores HPE e Dell</h3>
+        <p>Sizing com CloudPhysics, implantação de servidores e expansão de storage, migração das VMs e backup diário com Proxmox Backup Server.</p>
+        <div class="case-result"><div><b>107</b><span>VMs migradas em 2 clientes</span></div><div><b>Diário</b><span>backup com relatório automático</span></div></div>
+      </article>
+      <article class="case reveal">
+        <div class="case-meta"><span class="chip">VMware + SQL Server</span><span class="chip gray">Indústria farmacêutica</span></div>
+        <h3>Cluster VMware e SQL Server sem paradas não planejadas desde 2015</h3>
+        <p>Gestão integrada de virtualização e bancos de dados de uma das maiores farmacêuticas do país, com apenas manutenções programadas.</p>
+        <div class="case-result"><div><b>0</b><span>indisponibilidades não planejadas</span></div><div><b>2015</b><span>início do contrato</span></div></div>
+      </article>
+      <article class="case reveal">
+        <div class="case-meta"><span class="chip">Oracle</span><span class="chip gray">Rede de concessionárias</span></div>
+        <h3>Upgrade Oracle 10g para 19c em base de ERP de 2,2 TB</h3>
+        <p>Backup, migração, upgrade e tuning de uma base Oracle de missão crítica do TOTVS Protheus, executados em uma única janela planejada.</p>
+        <div class="case-result"><div><b>2,2 TB</b><span>base migrada</span></div><div><b>32 h</b><span>janela total</span></div><div><b>19c</b><span>versão suportada</span></div></div>
+      </article>
+      <article class="case reveal">
+        <div class="case-meta"><span class="chip">VMware</span><span class="chip gray">Grupo automotivo</span></div>
+        <h3>Sustentação de cluster VMware e bases Oracle desde 2008</h3>
+        <p>Migração do ambiente físico para virtual e, desde então, gestão contínua do cluster e administração das bases Oracle do ERP.</p>
+        <div class="case-result"><div><b>120</b><span>VMs gerenciadas</span></div><div><b>18 anos</b><span>de contrato</span></div></div>
+      </article>
+      <article class="case reveal">
+        <div class="case-meta"><span class="chip">SQL Server</span><span class="chip gray">Indústria de alimentos</span></div>
+        <h3>SQL Server Standard em Windows para Enterprise em SUSE Linux</h3>
+        <p>Migração de um ambiente de alta carga com ganho de segurança, atualizações sem reboot (live patching), menor overhead e storage XFS de menor latência.</p>
+        <div class="case-result"><div><b>2022</b><span>Enterprise Edition</span></div><div><b>Linux</b><span>SUSE Enterprise</span></div></div>
+      </article>
+      <article class="case reveal">
+        <div class="case-meta"><span class="chip">HPE SimpliVity</span><span class="chip gray">Indústria de alimentos</span></div>
+        <h3>Novo ambiente hiperconvergente com POC do ERP</h3>
+        <p>Dimensionamento com HPE CloudPhysics, design de cluster SimpliVity e prova de conceito de 40 dias com o ERP principal antes da compra.</p>
+        <div class="case-result"><div><b>40 dias</b><span>de POC validada</span></div><div><b>HCI</b><span>computação + storage + backup</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SECTORS -->
+<section class="section section-soft">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Setores</span>
+      <h2>Experiência em operações de alta exigência</h2>
+    </div>
+    <div class="sectors reveal">
+      <div class="sector"><span class="sector-dot"></span><div>Farmacêutico<small>Indústria e distribuição</small></div></div>
+      <div class="sector"><span class="sector-dot"></span><div>Alimentos e bebidas<small>Indústrias e frigoríficos</small></div></div>
+      <div class="sector"><span class="sector-dot"></span><div>Automotivo<small>Redes de concessionárias</small></div></div>
+      <div class="sector"><span class="sector-dot"></span><div>Varejo<small>Redes de supermercados</small></div></div>
+      <div class="sector"><span class="sector-dot"></span><div>Agronegócio<small>Nutrição animal e insumos</small></div></div>
+      <div class="sector"><span class="sector-dot"></span><div>Energia<small>Transmissão de energia</small></div></div>
+      <div class="sector"><span class="sector-dot"></span><div>Setor público<small>Governo e defesa</small></div></div>
+      <div class="sector"><span class="sector-dot"></span><div>Grupos empresariais<small>Holdings e serviços</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="section" id="clientes">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Clientes</span>
+      <h2>Empresas que confiam na G7</h2>
+      <p>Relacionamentos construídos ao longo de anos, muitos com mais de uma década de contrato.</p>
+    </div>
+    <div class="clients reveal">
+      <div class="client">Alphaville</div>
+      <div class="client">Belcar</div>
+      <div class="client">GSA</div>
+      <div class="client">Geolab</div>
+      <div class="client">Complem</div>
+      <div class="client">Fujioka</div>
+      <div class="client">SESC</div>
+      <div class="client">PepsiCo</div>
+      <div class="client">Friato</div>
+      <div class="client">Ministério do Exército</div>
+      <div class="client">Plenatrans</div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH -->
+<section class="section section-dark" style="padding:80px 0">
+  <div class="container">
+    <div class="section-head reveal" style="margin-bottom:32px">
+      <span class="eyebrow">Tecnologias</span>
+      <h2>Plataformas que dominamos</h2>
+    </div>
+    <div class="tech reveal">
+      <span>VMware vSphere / vCenter</span><span>HPE SimpliVity</span><span>HPE VM Essentials</span><span>Proxmox VE</span><span>Oracle Database 19c</span><span>Oracle Data Guard</span><span>Oracle RMAN</span><span>Oracle Database Appliance</span><span>SQL Server 2012 – 2022</span><span>SQL Server on Linux</span><span>MySQL</span><span>IBM DB2</span><span>TOTVS Protheus</span><span>SAP (bases de dados)</span><span>HPE ProLiant</span><span>HPE MSA / 3PAR</span><span>HPE BladeSystem</span><span>Aruba Networking</span><span>Windows Server</span><span>SUSE / Red Hat Linux</span><span>Omnissa Horizon (VDI)</span><span>Veeam</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="sobre">
+  <div class="container about-grid">
+    <div class="reveal">
+      <span class="eyebrow">Sobre a G7</span>
+      <h2>Engenharia sênior, relacionamento de longo prazo</h2>
+      <p>Fundada em 2001, a G7 Tecnologia nasceu para resolver problemas complexos de infraestrutura. Fomos pioneiros na virtualização de ambientes TOTVS Protheus e, desde então, acompanhamos nossos clientes em cada geração de servidores, storages e bancos de dados.</p>
+      <p>Somos parceiros oficiais HPE e atendemos empresas de grande porte em diversos setores. A G7 é uma consultoria boutique conduzida pelo fundador: o cliente fala diretamente com o especialista que projeta e opera o ambiente, sem camadas de atendimento.</p>
+      <p>Temos experiência em ambientes multinacionais: após a aquisição da Mabel pela PepsiCo, a G7 apoiou a transição da infraestrutura junto a equipes da PepsiCo de vários países, principalmente México e Índia.</p>
+      <p>Atendemos clientes em todo o Brasil e estamos disponíveis para projetos remotos no exterior.</p>
+      <a href="#contato" class="btn btn-dark" style="margin-top:10px">Converse com a G7 <span class="arrow">→</span></a>
+    </div>
+    <div class="values reveal">
+      <div class="value"><h4>Responsabilidade sobre o resultado</h4><p>Assumimos o ambiente de ponta a ponta: virtualização, storage, sistema operacional e banco de dados.</p></div>
+      <div class="value"><h4>Continuidade em primeiro lugar</h4><p>Toda mudança tem plano de retorno, janela acordada e validação com o cliente.</p></div>
+      <div class="value"><h4>Transparência técnica</h4><p>Diagnósticos baseados em dados, documentação clara e recomendações sem viés de venda.</p></div>
+      <div class="value"><h4>Parceria duradoura</h4><p>Vários clientes estão conosco há mais de 10 anos, alguns desde a década de 2000.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section class="section section-soft" id="lideranca">
+  <div class="container">
+    <div class="section-head reveal" style="margin-bottom:36px">
+      <span class="eyebrow">Liderança técnica</span>
+      <h2>Quem executa o seu projeto</h2>
+    </div>
+    <div class="leader reveal">
+      <div class="avatar">FS<img src="fernando.jpg" alt="Fernando Setti" onerror="this.remove()"></div>
+      <div>
+        <h3>Fernando Setti</h3>
+        <div class="leader-role">Fundador e Consultor Principal de Infraestrutura</div>
+        <p>Especialista sênior em infraestrutura corporativa e bancos de dados, com mais de duas décadas de atuação prática no desenho, migração e sustentação de ambientes de TI de missão crítica.</p>
+        <p>Lidera pessoalmente os projetos da G7: o cliente conversa diretamente com quem projeta e executa.</p>
+        <div class="tags"><span>Virtualização corporativa</span><span>Proxmox VE</span><span>Oracle DBA</span><span>SQL Server</span><span>Infraestrutura HPE</span><span>Recuperação de desastres</span></div>
+        <ul class="creds"><li><b>VMware Certified Professional</b> (VCP5)</li><li><b>HPE Sales Certified</b> – HPE Aruba Networking Solutions</li><li><b>HPE</b> Hybrid Cloud (2020)</li><li><b>Idiomas:</b> português e inglês</li></ul>
+        <a href="https://www.linkedin.com/in/fernandosetti/" target="_blank" rel="noopener" class="btn btn-dark"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C21.6 8.65 22 11.2 22 14.5V21h-4v-5.8c0-1.38-.03-3.16-1.93-3.16-1.93 0-2.22 1.5-2.22 3.06V21h-4z"/></svg> Perfil no LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding:0 0 104px">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div>
+        <h2>Seu ambiente VMware ou banco de dados está no limite?</h2>
+        <p>Agende um diagnóstico técnico e receba um plano de ação objetivo.</p>
+      </div>
+      <a href="#contato" class="btn btn-primary">Agendar diagnóstico <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section-soft" id="contato">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <span class="eyebrow">Contato</span>
+      <h2>Vamos conversar sobre o seu ambiente</h2>
+      <p>Conte-nos o desafio. Um especialista da G7 retornará o contato.</p>
+      <div class="contact-line">
+        <div class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+        <div><b>E-mail</b><a href="mailto:contato@g7tecnologia.com">contato@g7tecnologia.com</a></div>
+      </div>
+      <div class="contact-line">
+        <div class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div><b>Atendimento</b><span>Segunda a sexta, 8h às 18h · Monitoramento 24x7 para clientes com contrato</span></div>
+      </div>
+      <div class="contact-line">
+        <div class="ci"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+        <div><b>Abrangência</b><span>Brasil e projetos remotos no exterior</span></div>
+      </div>
+    </div>
+    <form id="contactForm" class="reveal" novalidate>
+      <div class="row">
+        <div><label for="nome">Nome</label><input id="nome" name="name" required autocomplete="name"></div>
+        <div><label for="empresa">Empresa</label><input id="empresa" name="company" required autocomplete="organization"></div>
+      </div>
+      <div class="row">
+        <div><label for="email">E-mail corporativo</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+        <div><label for="pais">País</label><input id="pais" name="country" autocomplete="country-name"></div>
+      </div>
+      <div class="row">
+        <div><label for="interesse">Tenho interesse em</label><select id="interesse" name="interest"><option>Projeto de consultoria</option><option>Parceria white label</option><option>Suporte técnico sob demanda</option><option>Serviços gerenciados</option><option>Outro</option></select></div>
+        <div><label for="assunto">Tecnologia</label><select id="assunto" name="topic"><option>VMware / Virtualização</option><option>Proxmox / Modernização</option><option>Oracle Database</option><option>SQL Server</option><option>Infraestrutura HPE</option><option>Bancos de dados de ERP (Protheus / SAP)</option><option>Outro</option></select></div>
+      </div>
+      <label for="msg">Mensagem</label>
+      <textarea id="msg" name="message" required placeholder="Descreva brevemente o ambiente e o desafio"></textarea>
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" class="btn btn-primary" id="sendBtn">Enviar mensagem <span class="arrow">→</span></button>
+      <p class="form-status" id="formStatus" role="status"></p>
+      <p class="form-note">Seus dados são usados apenas para responder a este contato. <a href="privacy.html" style="text-decoration:underline">Política de privacidade</a>.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a href="#inicio" class="logo" style="margin-bottom:16px"><svg class="logo-svg" viewBox="70 -700 5532 915" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="G7 Tecnologia"><path fill="url(#g7grad)" d="M156 -475C156 -565 189 -598 299 -598C354 -598 414 -592 478 -581L488 -655C426 -669 360 -676 303 -676C137 -676 70 -614 70 -479V-186C70 -63 122 10 292 10C361 10 438 0 503 -19V-306H420V-80C374 -71 330 -68 295 -68C181 -68 156 -106 156 -191Z M603 -572H914L649 0H734L1000 -575V-646H603Z"/><path fill="currentColor" transform="translate(1240 0)" d="M219 0H305V-589H504V-666H20V-589H219Z M663 -170V-211H953V-313C953 -414 914 -497 770 -497C625 -497 579 -416 579 -315V-169C579 -59 628 10 772 10C833 10 898 -1 944 -18L933 -85C880 -71 827 -62 779 -62C684 -62 663 -93 663 -170ZM663 -321C663 -389 691 -427 770 -427C849 -427 872 -389 872 -321V-281H663Z M1249 10C1292 10 1341 3 1366 -5L1358 -75C1320 -67 1285 -64 1251 -64C1167 -64 1139 -88 1139 -164V-323C1139 -399 1167 -423 1251 -423C1285 -423 1320 -420 1358 -412L1365 -482C1340 -490 1292 -497 1249 -497C1097 -497 1055 -432 1055 -320V-167C1055 -55 1093 10 1249 10Z M1872 0V-373C1872 -448 1844 -497 1766 -497C1708 -497 1624 -471 1570 -445L1562 -487H1494V0H1578V-368C1630 -395 1705 -417 1741 -417C1772 -417 1788 -404 1788 -372V0Z M2398 -173V-314C2398 -416 2342 -497 2200 -497C2058 -497 2002 -416 2002 -314V-173C2002 -71 2058 10 2200 10C2342 10 2398 -71 2398 -173ZM2314 -317V-170C2314 -99 2276 -63 2200 -63C2124 -63 2086 -99 2086 -170V-317C2086 -388 2124 -424 2200 -424C2276 -424 2314 -388 2314 -317Z M2617 0V-698L2533 -686V0Z M3148 -173V-314C3148 -416 3092 -497 2950 -497C2808 -497 2752 -416 2752 -314V-173C2752 -71 2808 10 2950 10C3092 10 3148 -71 3148 -173ZM3064 -317V-170C3064 -99 3026 -63 2950 -63C2874 -63 2836 -99 2836 -170V-317C2836 -388 2874 -424 2950 -424C3026 -424 3064 -388 3064 -317Z M3660 -487H3520C3497 -494 3463 -497 3438 -497C3299 -497 3248 -436 3248 -330V-308C3248 -244 3270 -196 3316 -170C3290 -150 3270 -120 3270 -84C3270 -39 3293 -1 3365 5C3422 10 3440 12 3494 17C3551 22 3566 29 3566 70C3566 121 3554 138 3430 138C3381 138 3318 130 3267 118L3255 184C3310 199 3387 207 3432 207C3608 207 3645 172 3645 66C3645 -8 3611 -42 3523 -51C3462 -57 3436 -60 3385 -65C3363 -67 3353 -74 3353 -93C3353 -114 3371 -131 3388 -145C3403 -143 3420 -142 3438 -142C3565 -142 3629 -203 3629 -308V-330C3628 -368 3620 -402 3602 -427L3660 -438ZM3549 -329V-308C3549 -244 3518 -211 3438 -211C3358 -211 3327 -234 3327 -308V-329C3327 -401 3357 -428 3438 -428C3519 -428 3549 -400 3549 -329Z M3857 0V-487H3773V0ZM3857 -565V-686H3773V-565Z M4362 -339C4362 -443 4316 -497 4177 -497C4125 -497 4063 -488 4017 -476L4026 -409C4064 -417 4125 -425 4172 -425C4251 -425 4278 -404 4278 -343V-267H4148C4050 -267 3999 -231 3999 -130C3999 -44 4037 10 4128 10C4187 10 4243 -6 4286 -36L4291 0H4362ZM4278 -102C4241 -78 4194 -62 4152 -62C4092 -62 4083 -82 4083 -132C4083 -181 4102 -197 4154 -197H4278Z"/></svg></a>
+        <p style="max-width:320px;margin-top:16px">Consultoria especializada em VMware, Oracle, SQL Server e infraestrutura HPE. Desde 2001.</p>
+      </div>
+      <div><h4>Especialidades</h4><ul><li><a href="#especialidades">VMware vSphere</a></li><li><a href="#especialidades">Oracle Database</a></li><li><a href="#especialidades">SQL Server</a></li><li><a href="#servicos">Infraestrutura HPE</a></li></ul></div>
+      <div><h4>Empresa</h4><ul><li><a href="#sobre">Sobre a G7</a></li><li><a href="#casos">Casos de sucesso</a></li><li><a href="#clientes">Clientes</a></li><li><a href="#metodologia">Metodologia</a></li></ul></div>
+      <div><h4>Contato</h4><ul><li><a href="mailto:contato@g7tecnologia.com">contato@g7tecnologia.com</a></li><li><a href="mailto:partnerships@g7tecnologia.com">partnerships@g7tecnologia.com</a></li><li><a href="#contato">Solicitar diagnóstico</a></li></ul></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> G7 Tecnologia · GSETTI Tecnologia Ltda.</span>
+      <span><a href="privacy.html">Privacidade</a> · Parceiro oficial HPE</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const header = document.querySelector('header');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 20);
+  window.addEventListener('scroll', onScroll); onScroll();
+  const menu = document.getElementById('menu');
+  document.getElementById('burger').addEventListener('click', () => menu.classList.toggle('open'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  const form = document.getElementById('contactForm');
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const st = document.getElementById('formStatus'), btn = document.getElementById('sendBtn');
+    const v = id => document.getElementById(id).value.trim();
+    if (!v('nome') || !v('empresa') || !v('msg') || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email'))) { st.className = 'form-status err'; st.textContent = 'Preencha nome, empresa, um e-mail válido e a mensagem.'; return; }
+    if (form.querySelector('[name=botcheck]').checked) return;
+    const subject = '[Site] ' + v('interesse') + ' - ' + v('empresa');
+    const data = { access_key: '4e8920b5-8bd2-4510-b19c-d43792eccc12', subject: subject, from_name: 'Site G7 (PT)', replyto: v('email'), 'Nome': v('nome'), 'Empresa': v('empresa'), email: v('email'), 'País': v('pais'), 'Interesse': v('interesse'), 'Tecnologia': v('assunto'), 'Mensagem': v('msg') };
+    btn.disabled = true; st.className = 'form-status'; st.textContent = 'Enviando…';
+    const ac = new AbortController(); const tm = setTimeout(() => ac.abort(), 15000);
+    try {
+      const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', signal: ac.signal, headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) });
+      const j = await r.json();
+      if (r.ok && j.success === true) { st.className = 'form-status ok'; st.textContent = 'Mensagem enviada. Obrigado! Retornaremos em breve.'; form.reset(); }
+      else throw new Error('fail');
+    } catch (err) {
+      const body = Object.entries(data).filter(([k]) => !['access_key','subject','from_name','replyto'].includes(k)).map(([k, val]) => k + ': ' + val).join('\n');
+      st.className = 'form-status err'; st.textContent = 'Não foi possível enviar pelo site. Abrimos seu e-mail com a mensagem pronta.';
+      window.location.href = 'mailto:contato@g7tecnologia.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    } finally { clearTimeout(tm); btn.disabled = false; }
+  });
+</script>
+</body>
+</html>
