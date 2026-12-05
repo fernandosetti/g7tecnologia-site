@@ -1,9 +1,9 @@
 # G7 Tecnologia
 
-> Founder-led boutique IT consultancy from Brazil (founded 2001, legal name GSETTI Tecnologia Ltda.) specializing in mission-critical virtualization and databases: VMware vSphere, Proxmox VE, Oracle Database and Microsoft SQL Server, plus HPE infrastructure. Official HPE partner. Available for remote engagements worldwide, in English or Portuguese, as projects, white-label partnerships or managed services.
+> Boutique IT consultancy from Brazil (founded 2001, legal name GSETTI Tecnologia Ltda.) specializing in mission-critical virtualization and databases: VMware vSphere, Proxmox VE, Oracle Database and Microsoft SQL Server, plus HPE infrastructure. Official HPE partner. Available for remote engagements worldwide, in English or Portuguese, as projects, white-label partnerships or managed services.
 
 ## Key facts
-- Founded: 2001 (Brazil). Founder and principal consultant: Fernando Setti.
+- Founded: 2001 (Brazil). Founder and principal consultant: Fernando Setti, who oversees every engagement; senior engineering capacity is sized to each project.
 - Core practices: VMware vSphere; Proxmox VE and VMware exit / platform modernization (incl. HPE VM Essentials); Oracle Database (DBA, Data Guard, RMAN, upgrades, tuning, ODA); Microsoft SQL Server (performance tuning, HA, SQL Server on Linux).
 - Also: HPE SimpliVity, HPE ProLiant, HPE MSA/3PAR storage, SAP and TOTVS Protheus ERP databases, disaster recovery, 24/7 automated monitoring.
 - Engagement models: project-based consulting, on-demand engineering (hourly), fractional consulting, white-label partnerships for MSPs/system integrators, managed infrastructure and DBA services.
@@ -25,6 +25,7 @@ Alphaville, Belcar, GSA, Geolab, Complem, Fujioka, SESC, PepsiCo, Friato, Brazil
 ## Pages
 - [Home (Portuguese)](https://g7tecnologia.com/): full site in Portuguese
 - [Home (English)](https://g7tecnologia.com/en.html): full site in English, including partnerships and engagement models
+- [Home (German)](https://g7tecnologia.com/de.html): full site in German (communication in English)
 - [Privacy notice](https://g7tecnologia.com/privacy.html)
 
 ## Contact
